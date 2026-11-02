@@ -1,0 +1,4 @@
+interface:
+  display_name: "Začněte s DREEM"
+  short_description: "Odhad bez účtu nebo připojení vašeho DREEM"
+  default_prompt: "Použij $dreem:pripojit a pomoz mi začít s DREEM v mém AI pomocníkovi."

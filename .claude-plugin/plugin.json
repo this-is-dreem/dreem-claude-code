@@ -1,0 +1,26 @@
+{
+  "name": "dreem",
+  "version": "1.0.3",
+  "description": "Odhad ceny nemovitosti bez účtu a pomoc s prodejem přes vaše DREEM. Také pronájem, koupě a nájem. Změny pouze podle vašeho zadání a oprávnění.",
+  "author": {
+    "name": "This is DREEM s.r.o.",
+    "url": "https://www.dreem.cz"
+  },
+  "homepage": "https://www.dreem.cz",
+  "keywords": [
+    "dreem",
+    "real-estate",
+    "bydleni",
+    "prodej",
+    "pronajem",
+    "property",
+    "housing"
+  ],
+  "displayName": "DREEM",
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://www.dreem.cz/cs/o-nas",
+  "privacyPolicyUrl": "https://www.dreem.cz/cs/ochrana-osobnich-udaju",
+  "documentationUrl": "https://www.dreem.cz/cs/ai",
+  "termsOfServiceUrl": "https://www.dreem.cz/cs/podminky-ai",
+  "repository": "https://github.com/this-is-dreem/dreem-claude-code"
+}

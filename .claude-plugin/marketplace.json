@@ -1,0 +1,16 @@
+{
+  "name": "dreem",
+  "owner": {
+    "name": "This is DREEM s.r.o.",
+    "url": "https://www.dreem.cz"
+  },
+  "description": "DREEM property estimates and your existing client account.",
+  "plugins": [
+    {
+      "name": "dreem",
+      "source": "./",
+      "description": "Odhad ceny nemovitosti bez účtu a pomoc s prodejem přes vaše DREEM. Také pronájem, koupě a nájem. Změny pouze podle vašeho zadání a oprávnění.",
+      "category": "productivity"
+    }
+  ]
+}

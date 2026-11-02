@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bydlení s DREEM"
+  short_description: "Prodej, pronájem a hledání bydlení s DREEM"
+  default_prompt: "Použij $dreem:bydleni a pomoz mi s dalším krokem mého bydlení přes DREEM."

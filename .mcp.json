@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dreem": {
+      "type": "http",
+      "url": "https://api.dreem.cz/v1/dreem/client-mcp",
+      "oauth": {
+        "scopes": "dreem:read dreem:write"
+      }
+    }
+  }
+}
