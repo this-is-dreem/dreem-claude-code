@@ -40,7 +40,7 @@ Never paste passwords, login codes or access tokens into a conversation. Revoke 
 claude plugin update dreem@dreem
 ```
 
-For a local checkout, run `claude plugin marketplace add .` and `claude plugin install dreem@dreem`.
+For a local checkout, run `claude plugin marketplace add ./` and `claude plugin install dreem@dreem`.
 For a temporary session, run `claude --plugin-dir .`.
 
 ## Links
